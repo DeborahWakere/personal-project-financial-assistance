@@ -1,0 +1,198 @@
+body {
+    background-color: rgb(4, 4, 92);
+    margin: 0;
+    max-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: rgb(172, 171, 171);
+    text-align: center;
+}
+
+div {
+    display: flex;
+    flex-direction: column;          
+    border: 1px;
+    border-radius: 20px;
+    box-sizing: border-box; 
+    background-color: rgb(172, 171, 171);
+    max-height: 100%;
+    max-width: 5000px;
+    padding: 15px;
+    width: 800px;
+    height: 1100px;
+}
+@media (max-width: 768px) {
+    div {
+        width: 95%;
+        padding: 10px;        
+    }
+    .calender {
+        gap: 20px;
+    }
+}
+
+.calender {
+    border-collapse: collapse;
+    background: rgb(172, 171, 171);
+    color: rgb(4, 4, 92);
+    max-width: 400px;
+    max-width: 400px;
+    padding: 20px;
+    margin-left: 100px;
+    margin-top: 50px;
+}
+.calenderTop, .calender_body {
+    font-weight: bold;
+    padding: 20px;
+}
+.calenderTop {
+    background-color: rgb(14, 14, 130);
+    color: rgb(172, 171, 171);
+}
+.incomeData {
+    height: 50px;
+    width: 10px;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-bottom: 10px;
+    align-items: center;
+    cursor: pointer; 
+    color: rgb(4, 4, 92);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 500;
+}
+
+#income {
+    margin-top: 30px;
+    border: 1px solid rgb(4, 4, 92);
+    border-radius: 10px;
+    max-height: 80px;
+    height: 150px;
+    padding: 8px;
+}
+label {
+    color: rgb(4, 4, 92);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    font-weight: 500;
+}
+select {
+    margin-top: 5px;
+    border: 1px solid rgb(4, 4, 92);
+    border-radius: 10px;
+    max-height: 80px;
+    height: 65px;
+    padding: 8px;
+}
+option {
+    color: rgb(4, 4, 92);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.table-container {
+    width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #f0f0f4;
+    border: 1px solid #b3b2cc;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #1a237e; 
+    color: white;
+    font-weight: 500;
+}
+
+td {
+    border-bottom: 1px solid #dcdce6;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* Style inputs inside the table */
+table input, table select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+table input:focus, table select:focus {
+    outline: none;
+    border-color: rgb(4, 4, 92);
+    background-color:  white;
+}
+
+button {
+    background-color: rgb(4, 4, 92);
+    color: rgb(172, 171, 171);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    font-weight: 700;
+    border: 1px;
+    border-radius: 5px;
+    height: 150px;
+    margin-bottom: 10px;
+}
+button:hover {
+   opacity: 1;
+   background-color: rgb(8, 8, 170);
+}
+
+.full-width-footer {
+    display: flex;
+    justify-content: center;
+    height: 130px;
+    width: 100%;
+    background-color: transparent; 
+    padding: 20px 0;
+    max-width: 500px;
+}
+
+.footer-content {        
+    padding: 5px;         
+    display: flex;
+    align-items: center;        
+    gap: 5px;
+    color: rgb(4, 4, 92);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.footer-links a {
+    text-align: center;
+    color: rgb(4, 4, 92);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+}

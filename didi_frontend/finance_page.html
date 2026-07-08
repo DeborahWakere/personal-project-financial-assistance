@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance page</title>
+    <link rel="stylesheet" href="finance_page.css">
+</head>
+<body>
+    <header>
+            <h1>Didi Financial Assistance</h1>
+    </header>
+    <main>
+        <div>
+            <table class="calender">
+                <thead>
+                    <tr>
+                        <th class="calenderTop">Sun</th>
+                        <th class="calenderTop">Mon</th>
+                        <th class="calenderTop">Tue</th>
+                        <th class="calenderTop">Wed</th>
+                        <th class="calenderTop">Thu</th>
+                        <th class="calenderTop">Fri</th>
+                        <th class="calenderTop">Sat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="calender_body"></td>
+                        <td class="calender_body"></td>
+                        <td class="calender_body"></td>
+                        <td class="calender_body"></td>
+                        <td class="calender_body"></td>
+                        <td class="calender_body">1</td>
+                        <td class="calender_body">2</td>
+                    </tr>
+                    <tr></tr>
+                    <tr>
+                        <td class="calender_body">3</td>
+                        <td class="calender_body">4</td>
+                        <td class="calender_body">5</td>
+                        <td class="calender_body">6</td>
+                        <td class="calender_body">7</td>
+                        <td class="calender_body">8</td>
+                        <td class="calender_body">9</td>
+                    </tr>
+                    <tr>
+                        <td class="calender_body">10</td>
+                        <td class="calender_body">11</td>
+                        <td class="calender_body">12</td>
+                        <td class="calender_body">13</td>
+                        <td class="calender_body">14</td>
+                        <td class="calender_body">15</td>
+                        <td class="calender_body">16</td>
+                    </tr>
+                    <tr>
+                        <td class="calender_body">17</td>
+                        <td class="calender_body">18</td>
+                        <td class="calender_body">19</td>
+                        <td class="calender_body">20</td>
+                        <td class="calender_body">21</td>
+                        <td class="calender_body">22</td>
+                        <td class="calender_body">23</td>
+                    </tr>
+                    <tr>
+                        <td class="calender_body">24</td>
+                        <td class="calender_body">25</td>
+                        <td class="calender_body">26</td>
+                        <td class="calender_body">27</td>
+                        <td class="calender_body">28</td>
+                        <td class="calender_body">29</td>
+                        <td class="calender_body">30</td>
+                    </tr>
+                    <tr>
+                        <td class="calender_body">31</td>
+                        <td class="calender_body">1</td>
+                        <td class="calender_body">2</td>
+                        <td class="calender_body">3</td>
+                        <td class="calender_body">4</td>
+                        <td class="calender_body">5</td>
+                        <td class="calender_body">6</td>
+                    </tr>
+                </tbody>
+            </table>
+            <input id="income"  type="text" name="income" placeholder="income eg: $500.00">
+            <div class="incomeData">
+                <input type="radio" id="salaryRadio">
+                <label for="salary">Salary</label>
+                <input type="radio" id="otherRadio">
+                <label for="other">Other</label>
+            </div>
+
+            <div class="table-container">
+                <table id="expenseTable">
+                    <thead>
+                        <tr>
+                            <th>Expense Type</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" placeholder="e.g. Groceries" class="trigger-input"></td>
+                            <td><input type="number" placeholder="$0.00"></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" placeholder="e.g. Rent" class="trigger-input"></td>
+                            <td><input type="number" placeholder="$0.00"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <button type="submit">Create Budget</button>
+
+        </div>
+    </main>
+    <footer class="full-width-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Didi Financial Assistance. All rights reserved.</p>
+            <div class="footer-links">
+               <a href="#">Privacy Policy</a>
+               <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="finance_page.js"></script>
+</body>
+</html>

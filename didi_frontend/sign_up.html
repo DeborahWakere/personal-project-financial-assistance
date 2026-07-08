@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Didi Finance Assistance</title>
+    <link rel="stylesheet" href="sign_up.css">
+</head>
+<body>
+    <div>
+        <form id="signupForm">
+            <h1>Sign Up</h1>
+            <input id="fullName"  type="text" name="name" placeholder="Full Name: John Doe" required>
+            <input type="email" id="email" name="email" pattern="^[a-zA-Z]{2,}.*" title="Must have at least 2 letters before the @ symbol" required placeholder="Email: example@gmail.com">
+            <input id="password"  type="text" name="password" placeholder="Password" required>
+            <button type="submit" id="signUpBtn">Sign Up</button>
+
+        <p>
+            Already have an account? <a href="login.html" style="color: #1a237e; font-weight: bold; text-decoration: none;">login</a>
+        </p>
+        </form>
+
+    </div>
+    <script src="sign_up.js"></script>
+</body>
+</html>
